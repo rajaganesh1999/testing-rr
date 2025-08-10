@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - RR Web Developer</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+     Navigation 
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>RR</h2>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+                <li><a href="frontend-development.html" class="nav-link">Frontend Development</a></li>
+                <li><a href="backend-development.html" class="nav-link">Backend Development</a></li>
+                <li><a href="fullstack-development.html" class="nav-link">Full Stack Development</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="contact-btn" onclick="window.location.href='contact.html'">GET QUOTE</button>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+     Hero Section 
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-briefcase"></i>
+                    <span>Our Portfolio</span>
+                </div>
+                <h1>Showcasing Our <span class="highlight">Digital Excellence</span></h1>
+                <p>Explore our collection of successful web projects that have transformed businesses and delivered exceptional user experiences</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">30+</div>
+                        <div class="stat-label">Happy Clients</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">5+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     Filter Section 
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="education">Education</button>
+                <button class="filter-btn" data-filter="business">Business</button>
+                <button class="filter-btn" data-filter="technology">Technology</button>
+                <button class="filter-btn" data-filter="healthcare">Healthcare</button>
+                <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+            </div>
+        </div>
+    </section>
+
+     Portfolio Grid 
+    <section class="portfolio-grid">
+        <div class="container">
+            <div class="projects-grid">
+                
+                 Meru International School 
+                <div class="project-card" data-category="education">
+                    <div class="project-mockup">
+                        <div class="browser-frame">
+                            <div class="browser-header">
+                                <div class="browser-dots">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <div class="url-bar">meruinternationalschool.com</div>
+                            </div>
+                            <div class="website-preview meru-school">
+                                <div class="header-section">
+                                    <div class="logo-area">MERU</div>
+                                    <div class="nav-items">
+                                        <span></span><span></span><span></span><span></span>
+                                    </div>
+                                </div>
+                                <div class="hero-banner education-hero">
+                                    <div class="hero-text">
+                                        <div class="title-line"></div>
+                                        <div class="subtitle-line"></div>
+                                        <div class="cta-button"></div>
+                                    </div>
+                                    <div class="hero-image school-building"></div>
+                                </div>
+                                <div class="content-sections">
+                                    <div class="section-block"></div>
+                                    <div class="section-block"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Education</div>
+                        <h3>Meru International School</h3>
+                        <p>Modern educational website with student portal, admission system, and interactive features for enhanced learning experience.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">PHP</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://www.meruinternationalschool.com/" target="_blank" class="project-link">
+                                <i class="fas fa-external-link-alt"></i> Live Site
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                 Monarch Ergo 
+                <div class="project-card" data-category="business">
+                    <div class="project-mockup">
+                        <div class="browser-frame">
+                            <div class="browser-header">
+                                <div class="browser-dots">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <div class="url-bar">monarchergo.com</div>
+                            </div>
+                            <div class="website-preview monarch-ergo">
+                                <div class="header-section">
+                                    <div class="logo-area">MONARCH</div>
+                                    <div class="nav-items">
+                                        <span></span><span></span><span></span><span></span>
+                                    </div>
+                                </div>
+                                <div class="hero-banner business-hero">
+                                    <div class="hero-text">
+                                        <div class="title-line"></div>
+                                        <div class="subtitle-line"></div>
+                                        <div class="cta-button"></div>
+                                    </div>
+                                    <div class="hero-image office-furniture"></div>
+                                </div>
+                                <div class="content-sections">
+                                    <div class="product-grid">
+                                        <div class="product-item"></div>
+                                        <div class="product-item"></div>
+                                        <div class="product-item"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Business</div>
+                        <h3>Monarch Ergo</h3>
+                        <p>Professional ergonomic furniture website with product catalog, customization options, and seamless ordering system.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Bootstrap</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://www.monarchergo.com/" target="_blank" class="project-link">
+                                <i class="fas fa-external-link-alt"></i> Live Site
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                 Pi Cloud 
+                <div class="project-card" data-category="technology">
+                    <div class="project-mockup">
+                        <div class="browser-frame">
+                            <div class="browser-header">
+                                <div class="browser-dots">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <div class="url-bar">picloud.ai</div>
+                            </div>
+                            <div class="website-preview pi-cloud">
+                                <div class="header-section">
+                                    <div class="logo-area">Pi CLOUD</div>
+                                    <div class="nav-items">
+                                        <span></span><span></span><span></span><span></span>
+                                    </div>
+                                </div>
+                                <div class="hero-banner tech-hero">
+                                    <div class="hero-text">
+                                        <div class="title-line"></div>
+                                        <div class="subtitle-line"></div>
+                                        <div class="cta-button"></div>
+                                    </div>
+                                    <div class="hero-image cloud-servers"></div>
+                                </div>
+                                <div class="content-sections">
+                                    <div class="service-cards">
+                                        <div class="service-card"></div>
+                                        <div class="service-card"></div>
+                                        <div class="service-card"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Technology</div>
+                        <h3>Pi Cloud AI</h3>
+                        <p>Advanced cloud computing platform with AI integration, offering scalable infrastructure and intelligent automation solutions.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">AWS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://picloud.ai/" target="_blank" class="project-link">
+                                <i class="fas fa-external-link-alt"></i> Live Site
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                 Pi Data Centers 
+                <div class="project-card" data-category="technology">
+                    <div class="project-mockup">
+                        <div class="browser-frame">
+                            <div class="browser-header">
+                                <div class="browser-dots">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <div class="url-bar">pidatacenters.com</div>
+                            </div>
+                            <div class="website-preview pi-data">
+                                <div class="header-section">
+                                    <div class="logo-area">Pi DATA</div>
+                                    <div class="nav-items">
+                                        <span></span><span></span><span></span><span></span>
+                                    </div>
+                                </div>
+                                <div class="hero-banner data-hero">
+                                    <div class="hero-text">
+                                        <div class="title-line"></div>
+                                        <div class="subtitle-line"></div>
+                                        <div class="cta-button"></div>
+                                    </div>
+                                    <div class="hero-image data-center"></div>
+                                </div>
+                                <div class="content-sections">
+                                    <div class="feature-grid">
+                                        <div class="feature-item"></div>
+                                        <div class="feature-item"></div>
+                                        <div class="feature-item"></div>
+                                        <div class="feature-item"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Technology</div>
+                        <h3>Pi Data Centers</h3>
+                        <p>Enterprise data center solutions with real-time monitoring, security features, and comprehensive infrastructure management.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Docker</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://pidatacenters.com/" target="_blank" class="project-link">
+                                <i class="fas fa-external-link-alt"></i> Live Site
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                 Resonance Hyderabad 
+                <div class="project-card" data-category="healthcare">
+                    <div class="project-mockup">
+                        <div class="browser-frame">
+                            <div class="browser-header">
+                                <div class="browser-dots">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <div class="url-bar">resonancehyderabad.com</div>
+                            </div>
+                            <div class="website-preview resonance">
+                                <div class="header-section">
+                                    <div class="logo-area">RESONANCE</div>
+                                    <div class="nav-items">
+                                        <span></span><span></span><span></span><span></span>
+                                    </div>
+                                </div>
+                                <div class="hero-banner healthcare-hero">
+                                    <div class="hero-text">
+                                        <div class="title-line"></div>
+                                        <div class="subtitle-line"></div>
+                                        <div class="cta-button"></div>
+                                    </div>
+                                    <div class="hero-image medical-facility"></div>
+                                </div>
+                                <div class="content-sections">
+                                    <div class="service-list">
+                                        <div class="service-item"></div>
+                                        <div class="service-item"></div>
+                                        <div class="service-item"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Healthcare</div>
+                        <h3>Resonance Hyderabad</h3>
+                        <p>Modern healthcare website with appointment booking, patient portal, and comprehensive medical service information.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">PHP</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://resonancehyderabad.com/" target="_blank" class="project-link">
+                                <i class="fas fa-external-link-alt"></i> Live Site
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                 Pylonix 
+                <div class="project-card" data-category="technology">
+                    <div class="project-mockup">
+                        <div class="browser-frame">
+                            <div class="browser-header">
+                                <div class="browser-dots">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <div class="url-bar">pylonix.com</div>
+                            </div>
+                            <div class="website-preview pylonix">
+                                <div class="header-section">
+                                    <div class="logo-area">PYLONIX</div>
+                                    <div class="nav-items">
+                                        <span></span><span></span><span></span><span></span>
+                                    </div>
+                                </div>
+                                <div class="hero-banner tech-hero">
+                                    <div class="hero-text">
+                                        <div class="title-line"></div>
+                                        <div class="subtitle-line"></div>
+                                        <div class="cta-button"></div>
+                                    </div>
+                                    <div class="hero-image tech-solutions"></div>
+                                </div>
+                                <div class="content-sections">
+                                    <div class="solution-grid">
+                                        <div class="solution-card"></div>
+                                        <div class="solution-card"></div>
+                                        <div class="solution-card"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Technology</div>
+                        <h3>Pylonix</h3>
+                        <p>Innovative technology solutions platform with custom software development and digital transformation services.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Angular</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">Azure</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://www.pylonix.com/" target="_blank" class="project-link">
+                                <i class="fas fa-external-link-alt"></i> Live Site
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                 Pickle Jars 
+                <div class="project-card" data-category="ecommerce">
+                    <div class="project-mockup">
+                        <div class="browser-frame">
+                            <div class="browser-header">
+                                <div class="browser-dots">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <div class="url-bar">picklejars.in</div>
+                            </div>
+                            <div class="website-preview pickle-jars">
+                                <div class="header-section">
+                                    <div class="logo-area">PICKLE JARS</div>
+                                    <div class="nav-items">
+                                        <span></span><span></span><span></span><span></span>
+                                    </div>
+                                </div>
+                                <div class="hero-banner ecommerce-hero">
+                                    <div class="hero-text">
+                                        <div class="title-line"></div>
+                                        <div class="subtitle-line"></div>
+                                        <div class="cta-button"></div>
+                                    </div>
+                                    <div class="hero-image food-products"></div>
+                                </div>
+                                <div class="content-sections">
+                                    <div class="product-showcase">
+                                        <div class="product-card"></div>
+                                        <div class="product-card"></div>
+                                        <div class="product-card"></div>
+                                        <div class="product-card"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">E-commerce</div>
+                        <h3>Pickle Jars</h3>
+                        <p>Delicious food e-commerce platform with online ordering, payment integration, and delivery tracking system.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Stripe</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://picklejars.in/" target="_blank" class="project-link">
+                                <i class="fas fa-external-link-alt"></i> Live Site
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+     CTA Section 
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Start Your Project?</h2>
+                <p>Let's create something amazing together. Contact us to discuss your next web development project.</p>
+                <div class="cta-buttons">
+                    <button class="cta-btn primary" onclick="window.location.href='contact.html'">
+                        <i class="fas fa-paper-plane"></i>
+                        <span>Get Started</span>
+                    </button>
+                    <button class="cta-btn secondary" onclick="window.location.href='about.html'">
+                        <i class="fas fa-users"></i>
+                        <span>Learn More</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     Footer 
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>RR Web Developer</h3>
+                    <p>Creating exceptional web experiences that drive business growth and user engagement.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="frontend-development.html">Frontend Development</a></li>
+                        <li><a href="backend-development.html">Backend Development</a></li>
+                        <li><a href="fullstack-development.html">Full Stack Development</a></li>
+                        <li><a href="#">E-commerce</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 RR Web Developer. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+     Back to Top Button 
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="portfolio.js"></script>
+</body>
+</html>
